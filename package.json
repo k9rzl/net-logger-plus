@@ -4,7 +4,7 @@
   "private": true,
   "description": "Self-hostable amateur radio net manager. No dependencies unless you choose MongoDB.",
   "optionalDependencies": {
-    "mongodb": "^7.5.0"
+    "mongodb": "^8.0.0"
   },
   "type": "module",
   "license": "MIT",
